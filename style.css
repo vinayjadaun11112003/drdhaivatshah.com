@@ -6,7 +6,8 @@
   
 }
 body{
-    height:100vh;
+    height:auto;
+    min-height:100vh;
     width:100%;
 }
 html{
@@ -17,7 +18,8 @@ html{
 }
 #Frame-container{
    
-    height:25000px;
+    height:auto;
+    min-height:100vh;
     width:100%;
     background-color:rgb(255, 255, 255);
     display:flex;
@@ -92,7 +94,8 @@ html{
     width:120px;
 
 }
-.landing {
+.landing,
+.Landing {
     width:100%;
     height:800px;
     overflow:hidden;
@@ -361,7 +364,7 @@ html{
 }
 /* HALL OF FAME */
 .halloffame{
-    height:900px;
+    height:1700px;
     MARGIN-TOP:50PX;
     box-shadow: rgba(0, 0, 0, 0.34) 0px 3px 8px;
     width:98%;
@@ -390,6 +393,19 @@ html{
      justify-content:space-between;
      margin-bottom:90px;
 
+}
+.certification-portrait-additional{
+    height:330px;
+    width:98%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8%;
+    margin-top:-50px;
+    margin-bottom:40px;
+}
+.certification-portrait-additional .certificate{
+    width:220px;
 }
 #certification-portraitm{
     display:none;
@@ -1114,7 +1130,7 @@ display:none;
 /* assosiation */
 
 .asso{
-    height:1200px;
+    height:1450px;
     MARGIN-TOP:50PX;
     box-shadow: rgba(0, 0, 0, 0.34) 0px 3px 8px;
     width:98%;
@@ -1167,7 +1183,7 @@ display:none;
     /* border:1px solid red; */
 }
 #asso-container{
-    height:770px;
+    height:1000px;
     width:80%;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     /* border:1px solid red; */
@@ -2493,7 +2509,8 @@ i.fa-brands:hover{
         100% {transform:scale(4.5);}
       }
     body{
-        height:100vh;
+        height:auto;
+        min-height:100vh;
         width:100%;
     }
     html{
@@ -2501,7 +2518,8 @@ i.fa-brands:hover{
     }
     #Frame-container{
         
-        height:59900px;
+        height:auto;
+        min-height:100vh;
         width:100%;
         background-color:rgb(255, 255, 255);
         display:flex;
@@ -2539,7 +2557,8 @@ i.fa-brands:hover{
 	}
     /* landing */
 
-.landing {
+.landing,
+.Landing {
     width:100%;
     height:92vh;
     overflow:hidden;
@@ -2919,7 +2938,9 @@ i.fa-brands:hover{
          justify-content:space-between;
          display:none;
          margin-bottom:90px;
-    
+    }
+    .certification-portrait-additional{
+        display:none;
     }
     #certification-portraitm{
         /* border:1px solid red; */
@@ -3906,7 +3927,7 @@ display:none;
 
     /* association */
     .asso{
-        height:2100px;
+        height:2400px;
         MARGIN-TOP:50PX;
         box-shadow: rgba(0, 0, 0, 0.34) 0px 3px 8px;
         width:98%;
@@ -4052,7 +4073,7 @@ display:none;
 
    
     #asso-containerm{
-        height:1100px;
+        height:1350px;
         width:90%;
         box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
         /* border:1px solid red; */
@@ -5017,4 +5038,77 @@ display:none;
         .btn-phone{
             display:hidden;
         }
+}
+
+/* Let the research publication panels expand to fit the complete list. */
+.research{
+    height:auto;
+}
+.research-container.active,
+.research-containers.active{
+    height:auto;
+    overflow:visible;
+}
+#research-papers,
+#research-paperss{
+    height:auto;
+}
+
+/* Let the Awards section and its lists expand to fit the complete content. */
+.award {
+    height: auto;
+}
+.award-container.active,
+.award-containers.active {
+    height: auto;
+    overflow: visible;
+}
+#award-papers,
+#award-paperss {
+    height: auto;
+}
+/* Additional Hall of Fame portrait certificates. */
+.certification-portraitm-additional {
+    display: none;
+}
+@media screen and (min-device-width:350px) and (max-device-width:500px) {
+    .halloffame {
+        height: 3900px;
+    }
+    .certification-portraitm-additional {
+        height: 500px;
+        width: 98%;
+        display: flex;
+        margin-top: 40px;
+        margin-bottom: 90px;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+/* Allow the Training gallery to grow with its images and center its contact button. */
+.training {
+    height: auto;
+}
+.training-container {
+    height: auto;
+    overflow: visible;
+    padding-bottom: 40px;
+}
+#training-papers {
+    height: auto;
+}
+.abtnn {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* Give the new portrait Training photos enough height to show more of each image. */
+.training-photo-added {
+    height: 550px !important;
+}
+@media screen and (min-device-width:350px) and (max-device-width:500px) {
+    .training-photo-added {
+        height: 750px !important;
+    }
 }
