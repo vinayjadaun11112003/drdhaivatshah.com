@@ -5169,3 +5169,10 @@ display:none;
         min-height: 360px;
     }
 }
+/* Keep the main profile portrait in a rectangular frame on all screen sizes. */
+.photo { border-radius: 0; overflow: hidden; }
+.photo img { border-radius: 0; }
+
+/* Preserve the profile portrait's natural vertical proportions and match the site background. */
+.photo { width: min(80vw, 450px); height: auto; aspect-ratio: 2 / 3; background-color: #f7f5f0; border-radius: 0; overflow: hidden; margin-bottom: 50px; }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0; margin: 0; }
