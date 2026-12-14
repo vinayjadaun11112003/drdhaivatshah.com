@@ -1781,7 +1781,7 @@ select {
 }
 
 html {
-	font-size: 12px;
+	font-size: 14px;
 }
 
 .slider{
@@ -3541,7 +3541,7 @@ display:none;
     }
     
     html {
-        font-size: 12px;
+        font-size: 14px;
     }
     
     .slider{
@@ -5219,4 +5219,36 @@ display:none;
     width:100%;
     height:100%;
     object-fit:contain;
+}
+/* Diagonal repeating watermark on work cards and detail images. */
+.work-card-img,
+.work-info-img {
+    position: relative;
+    overflow: hidden;
+}
+.work-card-img::after,
+.work-info-img::after {
+    content: "drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah";
+    position: absolute;
+    top: -90%;
+    left: -55%;
+    width: 210%;
+    height: 280%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,.82);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 3;
+    text-align: center;
+    white-space: pre;
+    text-shadow: 0 1px 2px rgba(0,0,0,.35);
+    opacity: .36;
+    transform: rotate(-32deg);
+    pointer-events: none;
+}
+.work-info-img::after {
+    font-size: clamp(18px, 3vw, 34px);
 }
