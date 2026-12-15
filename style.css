@@ -5205,20 +5205,11 @@ display:none;
 @media (max-width: 600px) { .hero-page .info > .photo { min-height: 0; } .hero-page .info > .photo img { width: 100%; height: 100%; } }
 
 
-/* Use the 2026 video as the full-screen page loader. */
+/* Use loadern.gif as the full-screen page loader. */
 #preloader{
-    background:white;
-    animation:none;
+    background: white url(loadern.gif) no-repeat center center;
     inset:0;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-#preloader .preloader-video{
-    display:block;
-    width:100%;
-    height:100%;
-    object-fit:contain;
+    background-size: 5%;
 }
 /* Diagonal repeating watermark on work cards and detail images. */
 .work-card-img,
