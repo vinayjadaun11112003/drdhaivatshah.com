@@ -5228,7 +5228,7 @@ display:none;
 }
 .work-card-img::after,
 .work-info-img::after {
-    content: "drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah\A drdhaivatshah     drdhaivatshah     drdhaivatshah     drdhaivatshah";
+    content: "drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah\A drdhaivatshah          drdhaivatshah          drdhaivatshah          drdhaivatshah";
     position: absolute;
     top: -90%;
     left: -55%;
@@ -5245,10 +5245,11 @@ display:none;
     text-align: center;
     white-space: pre;
     text-shadow: 0 1px 2px rgba(0,0,0,.35);
-    opacity: .36;
+    opacity: .05;
     transform: rotate(-32deg);
     pointer-events: none;
 }
 .work-info-img::after {
     font-size: clamp(18px, 3vw, 34px);
 }
+
